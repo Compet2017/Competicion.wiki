@@ -21,6 +21,7 @@ El interfaz hombre-máquina deberá estar desarrollado en AngujarJS o Angular 2 
 * Consulta del listado de estaciones de destino del robot. 
 
 A modo de ejemplo se incluye un mockup del HMI a desarrollar:
+![Mapa Planta Robot](https://github.com/CompeticionGaliciaTIC2017/CompeticionAngular/blob/master/mapa_planta_robot.png)
 
 
 
