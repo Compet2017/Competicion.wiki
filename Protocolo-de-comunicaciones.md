@@ -5,6 +5,31 @@ Uno de estos módulos, Websocket Server, es el encargado de proporcionar el cana
 
 La forma de solicitar la conexión al servidor Websocket es a través de la petición  HTTP “ws://XXX.XXX.XXX.XXX:YYYY/ws”. Una vez se establece dicha conexión, ésta no se cerraría hasta que el cliente terminase la conexión.
 
+El listado de estaciones se obtiene con una petición a "http://UUU.UUU.UUU.UUU:VVVV/stop_stations.xml". En el fichero "stop_stations.xml" se guarda la información de las diferentes estaciones de parada a las que los robots van a ir.
+
+```
+<stop_stations>
+	<station>
+		<name>a</name>
+		<x>32</x>
+		<y>9.5</y>
+		<theta>0</theta>
+	</station>
+	<station>
+		<name>aa</name>
+		<x>33</x>
+		<y>10.5</y>
+		<theta>0</theta>
+	</station>
+	<station>
+		<name>aaa</name>
+		<x>34</x>
+		<y>11.5</y>
+		<theta>0</theta>
+	</station>
+</stop_stations>
+``` 
+
 # DESCRIPCIÓN DE LOS MENSAJES
 
 Los mensajes pueden clasificarse en mensajes de entrada y mensajes de salida.
@@ -35,3 +60,10 @@ Así como la estructura de los mensajes de confirmación dependen del tipo de ac
 | request | Se proporciona el mensaje "action" que ha generado el resultado de error  |
 
 
+# Listado de mensajes
+
+* [GET STATE](https://github.com/Compet2017/Competicion/wiki/Get-State)
+* [INSERT GOAL](https://github.com/Compet2017/Competicion/wiki/Insert-Goal)
+* [RESET](https://github.com/Compet2017/Competicion/wiki/Reset)
+* [CANCEL FOLLOWING](https://github.com/Compet2017/Competicion/wiki/Cancel-Following)
+* [GET ROUTE](https://github.com/Compet2017/Competicion/wiki/Get-Route)
