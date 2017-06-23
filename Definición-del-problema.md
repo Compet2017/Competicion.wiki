@@ -28,13 +28,9 @@ A modo de ejemplo se incluye un mockup del HMI a desarrollar:
 
 # Recursos proporcionados
 
-* [Documentación del protocolo de comunicaciones JSON a utilizar contra el servidor embarcado en el robot](https://github.com/Compet2017/Competicion/wiki)
+* [Documentación del protocolo de comunicaciones JSON a utilizar contra el servidor embarcado en el robot](https://github.com/Compet2017/Competicion/wiki/Protocolo-de-comunicaciones)
 * [Imagen con el plano del circuito que recorre el robot y las estaciones preconfiguradas](https://github.com/Compet2017/Competicion/blob/master/mapa_planta_robot.png)
 * [Imagen representativa del robot (vista en planta)](https://github.com/Compet2017/Competicion/blob/master/robot.png)
 * [Capturas de pantalla de una aplicación básica de ejemplo](https://github.com/Compet2017/Competicion/wiki/Capturas)
-
-
-
-
 
 
