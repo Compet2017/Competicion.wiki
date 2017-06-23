@@ -64,6 +64,7 @@ Así como la estructura de los mensajes de confirmación dependen del tipo de ac
 
 * [GET STATE](https://github.com/Compet2017/Competicion/wiki/Get-State)
 * [INSERT GOAL](https://github.com/Compet2017/Competicion/wiki/Insert-Goal)
+* [GET ROUTE](https://github.com/Compet2017/Competicion/wiki/Get-Route)
 * [RESET](https://github.com/Compet2017/Competicion/wiki/Reset)
 * [CANCEL FOLLOWING](https://github.com/Compet2017/Competicion/wiki/Cancel-Following)
-* [GET ROUTE](https://github.com/Compet2017/Competicion/wiki/Get-Route)
+
