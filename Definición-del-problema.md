@@ -2,7 +2,7 @@
 
 El objetivo de este desarrollo es de proporcionar un HMI (Human-Machine Interface, o interfaz hombre-máquina) para un robot autónomo del tipo AGV (Automatic Guided Vehicle, o vehículo de guiado automático).
 
-Para ello, se contará con un simulador de funcionamiento del AGV totalmente compatible con un robot real en funcionamiento en circuito cerrado ubicado en el exterior del evento GaliciaTIC.
+Para ello, se contará con un simulador de funcionamiento del AGV totalmente compatible con un robot real en funcionamiento en circuito cerrado ubicado en el exterior del evento.
 
 El robot está configurado para realizar un circuito en forma de óvalo, con dos paradas (estaciones) en las que dejar/recoger carga. En el propio robot (real o mediante simulador) se ejecuta un proceso servidor que, a través de un sencillo protocolo basado en JSON permite interaccionar con el robot (obtener información, actuar, etc.).
  
