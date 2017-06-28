@@ -22,15 +22,15 @@ El interfaz hombre-máquina deberá estar desarrollado en AngujarJS o Angular 2 
 
 A modo de ejemplo se incluye un mockup del HMI a desarrollar:
 
-![Mapa Planta Robot](https://lh6.googleusercontent.com/WLlD9CsoARwWe8rj1lOObGjW0Kfc1E-WB5SsAYcU_g-N6QP2c_pe3p61VdOi410v9rIIKhj8MpXr8pM=w1920-h859-rw)
+![Mapa Planta Robot](https://github.com/Compet2017/Competicion/blob/master/mapa_planta_robot.png)
 
 
 
 # Recursos proporcionados
 
 * [Documentación del protocolo de comunicaciones JSON a utilizar contra el servidor embarcado en el robot](https://github.com/Compet2017/Competicion/wiki/Protocolo-de-comunicaciones)
-* [Imagen con el plano del circuito que recorre el robot y las estaciones preconfiguradas](https://lh3.googleusercontent.com/aT3peysgZvnjiWQfo3XSfu-kXeB7rBYPEOdNx2HPZ8EAcdSmlfe0Jjo4frgmpZKE-orJ4LXz7FqHH18=w1920-h859-rw)
-* [Imagen representativa del robot (vista en planta)](https://lh4.googleusercontent.com/6YnyQ_dX7ufZfXhglrvr5YRpeawS6cJFm8hXxPxHQxcsH2ZIX_cm4SiRlChtTHxfF11XCaT4-ah7dYw=w1920-h920-rw)
+* [Imagen con el plano del circuito que recorre el robot y las estaciones preconfiguradas](https://github.com/Compet2017/Competicion/blob/master/mapa_planta_robot.png)
+* [Imagen representativa del robot (vista en planta)](https://github.com/Compet2017/Competicion/blob/master/robot.png)
 * [Capturas de pantalla de una aplicación básica de ejemplo](https://github.com/Compet2017/Competicion/wiki/Capturas)
 
 
