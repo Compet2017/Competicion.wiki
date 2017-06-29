@@ -22,7 +22,7 @@ El interfaz hombre-máquina deberá estar desarrollado en AngujarJS o Angular 2 
 
 A modo de ejemplo se incluye un mockup del HMI a desarrollar:
 
-![Mapa Planta Robot](https://github.com/Compet2017/Competicion/blob/master/mapa_planta_robot.png)
+![Mapa Planta Robot](https://github.com/Compet2017/Competicion/blob/master/mockup.png)
 
 
 
